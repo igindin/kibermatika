@@ -1,0 +1,38 @@
+{
+  "cli_version": "0.4.3",
+  "checkpoint_id": "67f1701351fb",
+  "session_id": "fac8be2c-1516-4982-a8c6-8477952ae01e",
+  "strategy": "manual-commit",
+  "created_at": "2026-02-20T11:51:47.170954Z",
+  "branch": "feat/drop-pages-v1-v5",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "local/src/components/effects/CyberParticles.jsx",
+    "local/src/components/effects/FramerExplosion.jsx",
+    "local/src/components/effects/LiquidBass.astro",
+    "local/src/components/effects/LiquidGlass.astro",
+    "local/src/components/effects/Shockwave.astro",
+    "local/src/pages/drop-v1.astro",
+    "local/src/pages/drop-v2.astro",
+    "local/src/pages/drop-v3.astro",
+    "local/src/pages/drop-v4.astro",
+    "local/src/pages/drop-v5.astro"
+  ],
+  "agent": "Claude Code",
+  "token_usage": {
+    "input_tokens": 1316,
+    "cache_creation_tokens": 64803,
+    "cache_read_tokens": 869553,
+    "output_tokens": 1609,
+    "api_call_count": 17
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-02-20T11:51:47.104099Z",
+    "agent_lines": 968,
+    "human_added": 1624,
+    "human_modified": 0,
+    "human_removed": 0,
+    "total_committed": 2592,
+    "agent_percentage": 37.34567901234568
+  }
+}

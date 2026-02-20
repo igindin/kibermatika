@@ -1,0 +1,35 @@
+{
+  "cli_version": "0.4.3",
+  "checkpoint_id": "67f1701351fb",
+  "strategy": "manual-commit",
+  "branch": "feat/drop-pages-v1-v5",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "local/src/components/effects/CyberParticles.jsx",
+    "local/src/components/effects/FramerExplosion.jsx",
+    "local/src/components/effects/LiquidBass.astro",
+    "local/src/components/effects/LiquidGlass.astro",
+    "local/src/components/effects/Shockwave.astro",
+    "local/src/pages/drop-v1.astro",
+    "local/src/pages/drop-v2.astro",
+    "local/src/pages/drop-v3.astro",
+    "local/src/pages/drop-v4.astro",
+    "local/src/pages/drop-v5.astro"
+  ],
+  "sessions": [
+    {
+      "metadata": "/67/f1701351fb/0/metadata.json",
+      "transcript": "/67/f1701351fb/0/full.jsonl",
+      "context": "/67/f1701351fb/0/context.md",
+      "content_hash": "/67/f1701351fb/0/content_hash.txt",
+      "prompt": "/67/f1701351fb/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 1316,
+    "cache_creation_tokens": 64803,
+    "cache_read_tokens": 869553,
+    "output_tokens": 1609,
+    "api_call_count": 17
+  }
+}
